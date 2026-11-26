@@ -1,8 +1,8 @@
 # Funniest Forecast for a City That Isn't
 
 ![Bounty](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf.svg)
-![Rank](https://make.fun/badge/huydieu9296/funniest-forecast-for-a-city-that-isnt/rank.svg)
-![Reward](https://make.fun/badge/huydieu9296/funniest-forecast-for-a-city-that-isnt/reward.svg)
+![Rank](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/huydieu9296/funniest-forecast-for-a-city-that-isnt/rank.svg)
+![Reward](https://make.fun/badge/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf/huydieu9296/funniest-forecast-for-a-city-that-isnt/reward.svg)
 
 A one-line weather forecast for Nowhere, the city the map forgot.
 
